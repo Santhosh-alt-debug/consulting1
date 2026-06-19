@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STACKLY - Professional Business Consulting & Strategic Solutions</title>
+    <meta name="description" content="STACKLY provides expert business consulting, financial advisory, market research, and digital transformation services to help your business grow.">
+    <meta property="og:title" content="STACKLY - Business Consulting">
+    <meta property="og:description" content="Expert consulting services for your business growth">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://stackly.com">
+    <meta property="og:image" content="https://images.pexels.com/photos/3183183/pexels-photo-3183183.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="STACKLY - Business Consulting">
+    <meta name="twitter:description" content="Expert consulting services for your business growth">
+    <meta name="twitter:image" content="https://images.pexels.com/photos/3183183/pexels-photo-3183183.jpeg?auto=compress&cs=tinysrgb&w=1200&fm=webp">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Syne:wght@400;500;600;700;800&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Initialization Screen -->
+    <div class="init-screen" id="initScreen">
+        <div class="init-content">
+            <div class="init-logo">STACKLY</div>
+            <div class="init-spinner"></div>
+            <p>Loading innovative solutions...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+           <div class="logo-container">
+    <a href="#" id="logoLink" aria-label="STACKLY Home">
+        <img src="consulting-logo.webp" alt="STACKLY Logo" class="logo-img">
+    </a>
+</div>
+            <nav aria-label="Main navigation">
+                <ul class="nav-menu" id="navMenu">
+                    <li class="dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">Home <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#" class="dropdown-item" data-page="home2">Home 2</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#about" class="nav-link scroll-link" data-section="about">About</a></li>
+                    <li><a href="#services" class="nav-link scroll-link" data-section="services">Services</a></li>
+                    <li><a href="#projects" class="nav-link scroll-link" data-section="projects">Projects</a></li>
+                    <li><a href="#contact" class="nav-link scroll-link" data-section="contact">Contact</a></li>
+                    <li><a href="#dashboard" class="nav-link scroll-link" data-section="dashboard">Dashboard</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="#" class="btn btn-outline" data-page="login" aria-label="Log in to your account">Log In</a>
+                <a href="#" class="btn btn-primary" data-page="signup" aria-label="Sign up for a new account">Sign Up</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+        <!-- HOME 1 PAGE (Default) -->
+        <div id="home-page" class="page active-page">
+            <!-- Hero Section -->
+            <section class="hero-section" id="home-hero">
+                <div class="hero-background">
+                    <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Modern office building" class="hero-bg-image">
+                    <div class="hero-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="hero-wrapper">
+                        <div class="hero-content animate-fade-in">
+                            <span class="hero-badge animate-slide-in">Welcome to Stackly</span>
+                            <h1 class="hero-title animate-slide-in">Transform Your Business With <span class="text-gradient">Expert Consulting</span></h1>
+                            <p class="hero-description animate-slide-in">We provide innovative digital solutions tailored to your business needs, helping you navigate complex challenges and achieve sustainable growth.</p>
+                            <div class="hero-buttons animate-slide-in">
+                                <a href="#" class="btn btn-primary btn-large" data-page="signup">Get Started</a>
+                                <a href="#services" class="btn btn-outline-light btn-large scroll-link" data-section="services">Learn More</a>
+                            </div>
+                            <div class="hero-stats animate-fade-in">
+                                <div class="stat-item">
+                                    <span class="stat-number" data-target="500">0</span>
+                                    <span class="stat-label">Projects</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number" data-target="98">0</span>
+                                    <span class="stat-label">Satisfaction</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number" data-target="15">0</span>
+                                    <span class="stat-label">Awards</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Section -->
+            <section class="dashboard-section" id="dashboard">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Dashboard" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">Analytics Dashboard</span>
+                        <h2>Powerful <span class="text-gradient">Insights</span></h2>
+                        <p>Real-time data visualization and performance metrics</p>
+                    </div>
+                    
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card animate-float-card" style="animation-delay: 0.1s">
+                            <div class="card-icon pulse-animation">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                            </div>
+                            <h3>Market Analysis</h3>
+                            <p>Real-time market insights and trends with predictive analytics to stay ahead of competition.</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                            <div class="card-stats">
+                                <div class="stat">
+                                    <span class="stat-value">+45%</span>
+                                    <span class="stat-label">Growth</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">23%</span>
+                                    <span class="stat-label">Share</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">85%</span>
+                                    <span class="stat-label">Accuracy</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-card animate-float-card" style="animation-delay: 0.2s">
+                            <div class="card-icon pulse-animation">
+                                <i class="fas fa-users" aria-hidden="true"></i>
+                            </div>
+                            <h3>Team Performance</h3>
+                            <p>Track your team's KPIs and optimize productivity with advanced analytics tools.</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 92%"></div>
+                            </div>
+                            <div class="card-stats">
+                                <div class="stat">
+                                    <span class="stat-value">98%</span>
+                                    <span class="stat-label">Efficiency</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">12</span>
+                                    <span class="stat-label">Members</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">92%</span>
+                                    <span class="stat-label">Morale</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-card animate-float-card" style="animation-delay: 0.3s">
+                            <div class="card-icon pulse-animation">
+                                <i class="fas fa-clock" aria-hidden="true"></i>
+                            </div>
+                            <h3>Project Timeline</h3>
+                            <p>Monitor project progress with real-time updates and milestone tracking.</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 78%"></div>
+                            </div>
+                            <div class="card-stats">
+                                <div class="stat">
+                                    <span class="stat-value">15</span>
+                                    <span class="stat-label">Active</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">92%</span>
+                                    <span class="stat-label">On Time</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">8</span>
+                                    <span class="stat-label">Completed</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-card animate-float-card" style="animation-delay: 0.4s">
+                            <div class="card-icon pulse-animation">
+                                <i class="fas fa-chart-pie" aria-hidden="true"></i>
+                            </div>
+                            <h3>Financial Overview</h3>
+                            <p>Revenue and expenses tracker with detailed financial insights and forecasts.</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 67%"></div>
+                            </div>
+                            <div class="card-stats">
+                                <div class="stat">
+                                    <span class="stat-value">$2.5M</span>
+                                    <span class="stat-label">Revenue</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">32%</span>
+                                    <span class="stat-label">Growth</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">18%</span>
+                                    <span class="stat-label">Margin</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-metrics animate-on-scroll">
+                        <div class="metric-card">
+                            <i class="fas fa-database"></i>
+                            <div>
+                                <span class="metric-value">1.2M</span>
+                                <span class="metric-label">Data Points</span>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <i class="fas fa-robot"></i>
+                            <div>
+                                <span class="metric-value">24/7</span>
+                                <span class="metric-label">AI Analytics</span>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <i class="fas fa-chart-bar"></i>
+                            <div>
+                                <span class="metric-value">150+</span>
+                                <span class="metric-label">Reports</span>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <i class="fas fa-bell"></i>
+                            <div>
+                                <span class="metric-value">Real-time</span>
+                                <span class="metric-label">Alerts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="about-section" id="about">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Business meeting" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="about-wrapper">
+                        <div class="about-content animate-on-scroll">
+                            <span class="section-tag">About Us</span>
+                            <h2>We're <span class="text-gradient">Stackly</span></h2>
+                            <p class="about-text">Stackly Consulting is a premier business consulting firm dedicated to helping organizations achieve their full potential. With years of experience and a team of expert consultants, we provide strategic guidance and innovative solutions to businesses of all sizes.</p>
+                            <p class="about-text">Our approach combines deep industry knowledge with cutting-edge analytics to deliver measurable results. We don't just advise – we partner with you to implement solutions that drive real growth.</p>
+                            <div class="about-features">
+                                <div class="about-feature">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    <span>10+ Years Experience</span>
+                                </div>
+                                <div class="about-feature">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    <span>200+ Happy Clients</span>
+                                </div>
+                                <div class="about-feature">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    <span>50+ Expert Consultants</span>
+                                </div>
+                                <div class="about-feature">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    <span>15+ Industry Awards</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section class="services-section" id="services">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Business team" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">What We Do</span>
+                        <h2>Our <span class="text-gradient">Services</span></h2>
+                        <p>Comprehensive solutions tailored to your business needs</p>
+                    </div>
+                    
+                    <div class="services-grid">
+                        <div class="service-card animate-card" style="animation-delay: 0.1s">
+                            <div class="service-icon">
+                                <i class="fas fa-handshake" aria-hidden="true"></i>
+                            </div>
+                            <h3>Business Consulting</h3>
+                            <p>Expert advice to improve business performance and operational efficiency across all departments.</p>
+                            <div class="service-stats">
+                                <span>95% Success</span>
+                                <span>200+ Cases</span>
+                            </div>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.2s">
+                            <div class="service-icon">
+                                <i class="fas fa-calculator" aria-hidden="true"></i>
+                            </div>
+                            <h3>Financial Advisory</h3>
+                            <p>Strategic financial planning and management to optimize resources and maximize returns.</p>
+                            <div class="service-stats">
+                                <span>32% ROI</span>
+                                <span>$2.5M Saved</span>
+                            </div>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.3s">
+                            <div class="service-icon">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                            </div>
+                            <h3>Market Research</h3>
+                            <p>In-depth market analysis and insights to identify opportunities and mitigate risks.</p>
+                            <div class="service-stats">
+                                <span>98% Accuracy</span>
+                                <span>500+ Studies</span>
+                            </div>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.4s">
+                            <div class="service-icon">
+                                <i class="fas fa-users-cog" aria-hidden="true"></i>
+                            </div>
+                            <h3>HR Consulting</h3>
+                            <p>Human resource optimization, talent acquisition, and team building strategies.</p>
+                            <div class="service-stats">
+                                <span>45% Efficiency</span>
+                                <span>1000+ Hires</span>
+                            </div>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.5s">
+                            <div class="service-icon">
+                                <i class="fas fa-microchip" aria-hidden="true"></i>
+                            </div>
+                            <h3>Digital Transformation</h3>
+                            <p>Leverage technology to streamline operations and enhance customer experiences.</p>
+                            <div class="service-stats">
+                                <span>60% Faster</span>
+                                <span>150+ Projects</span>
+                            </div>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.6s">
+                            <div class="service-icon">
+                                <i class="fas fa-globe-asia" aria-hidden="true"></i>
+                            </div>
+                            <h3>International Business</h3>
+                            <p>Global market entry strategies and cross-border business development.</p>
+                            <div class="service-stats">
+                                <span>25 Markets</span>
+                                <span>40+ Partners</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="projects-section" id="projects">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Project meeting" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">Our Work</span>
+                        <h2>Featured <span class="text-gradient">Projects</span></h2>
+                        <p>Successful transformations we've delivered for our clients</p>
+                    </div>
+                    
+                    <div class="projects-grid">
+                        <div class="project-card animate-card" style="animation-delay: 0.1s">
+                            <img src="https://images.pexels.com/photos/3760069/pexels-photo-3760069.jpeg?auto=compress&cs=tinysrgb&w=600&fm=webp" alt="Tech Startup Project">
+                            <div class="project-content">
+                                <h3>Tech Startup Scale-up</h3>
+                                <p>300% revenue growth in 2 years</p>
+                                <div class="project-meta">
+                                    <span class="project-tag">Growth</span>
+                                    <span class="project-date">2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="project-card animate-card" style="animation-delay: 0.2s">
+                            <img src="https://images.pexels.com/photos/4386326/pexels-photo-4386326.jpeg?auto=compress&cs=tinysrgb&w=600&fm=webp" alt="Manufacturing Project">
+                            <div class="project-content">
+                                <h3>Manufacturing Optimization</h3>
+                                <p>45% cost reduction across 5 facilities</p>
+                                <div class="project-meta">
+                                    <span class="project-tag">Efficiency</span>
+                                    <span class="project-date">2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="project-card animate-card" style="animation-delay: 0.3s">
+                            <img src="https://images.pexels.com/photos/3861972/pexels-photo-3861972.jpeg?auto=compress&cs=tinysrgb&w=600&fm=webp" alt="Retail Expansion Project">
+                            <div class="project-content">
+                                <h3>Retail Chain Expansion</h3>
+                                <p>12 new locations across India</p>
+                                <div class="project-meta">
+                                    <span class="project-tag">Expansion</span>
+                                    <span class="project-date">2025</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="project-card animate-card" style="animation-delay: 0.4s">
+                            <img src="https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=600&fm=webp" alt="Healthcare Project">
+                            <div class="project-content">
+                                <h3>Healthcare Digitalization</h3>
+                                <p>Digital transformation for 50+ clinics</p>
+                                <div class="project-meta">
+                                    <span class="project-tag">Digital</span>
+                                    <span class="project-date">2024</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="contact-section" id="contact">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Contact us" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">Get In Touch</span>
+                        <h2>Contact <span class="text-gradient">Us</span></h2>
+                        <p>We'd love to hear from you</p>
+                    </div>
+                    
+                    <div class="contact-wrapper">
+                        <div class="contact-info animate-on-scroll">
+                            <div class="contact-card">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Visit Us</h4>
+                                    <p>Chinna Thirupathi, Salem<br>Tamil Nadu, India - 636001</p>
+                                </div>
+                            </div>
+                            <div class="contact-card">
+                                <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Call Us</h4>
+                                    <p>+91 12345 67890<br>+91 98765 43210</p>
+                                </div>
+                            </div>
+                            <div class="contact-card">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Email Us</h4>
+                                    <p>info@stackly.com<br>support@stackly.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-card">
+                                <i class="fas fa-clock" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Working Hours</h4>
+                                    <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 2:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form animate-on-scroll">
+                            <h3>Send a Message</h3>
+                            <form id="contactForm" novalidate>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="contactName" class="visually-hidden">Full Name</label>
+                                        <input type="text" id="contactName" name="name" placeholder="Your full name" required>
+                                        <span class="error-message" id="contactNameError"></span>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="contactEmail" class="visually-hidden">Email Address</label>
+                                        <input type="email" id="contactEmail" name="email" placeholder="Your email address" required>
+                                        <span class="error-message" id="contactEmailError"></span>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactSubject" class="visually-hidden">Subject</label>
+                                    <input type="text" id="contactSubject" name="subject" placeholder="Subject" required>
+                                    <span class="error-message" id="contactSubjectError"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactMessage" class="visually-hidden">Message</label>
+                                    <textarea id="contactMessage" name="message" rows="5" placeholder="Your message" required></textarea>
+                                    <span class="error-message" id="contactMessageError"></span>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                                <div class="form-success" id="contactSuccess">Message sent successfully! We'll get back to you soon.</div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section class="testimonials-section">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Testimonials" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">Testimonials</span>
+                        <h2>What Our <span class="text-gradient">Clients Say</span></h2>
+                    </div>
+                    
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card animate-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"Stackly transformed our business operations completely. Their strategic insights helped us achieve 300% growth in just 2 years."</p>
+                            <div class="client-info">
+                                <h4>Rajesh Kumar</h4>
+                                <p>CEO, Techstart</p>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-card animate-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"The financial advisory services from Stackly helped us optimize our resources and increase profitability by 45%."</p>
+                            <div class="client-info">
+                                <h4>Priya Sharma</h4>
+                                <p>CFO, Manufacturepro</p>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-card animate-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"Their market research was instrumental in our successful expansion into new markets. Highly recommended!"</p>
+                            <div class="client-info">
+                                <h4>Amit Patel</h4>
+                                <p>Director, Retailchain</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Partners Section -->
+            <section class="partners-section">
+                <div class="container">
+                    <h3 class="trusted-link">Trusted by Industry Leaders</h3>
+                    <div class="partners-grid">
+                        <div class="partner-item trusted-link">Techstart</div>
+                        <div class="partner-item trusted-link">Manufacturepro</div>
+                        <div class="partner-item trusted-link">Retailchain</div>
+                        <div class="partner-item trusted-link">Healthcare+</div>
+                        <div class="partner-item trusted-link">Financecorp</div>
+                        <div class="partner-item trusted-link">Globaltrade</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- HOME 2 PAGE -->
+        <div id="home2-page" class="page">
+            <!-- Hero Section for Home 2 -->
+            <section class="hero-section" id="home2-hero">
+                <div class="hero-background">
+                    <img src="https://images.pexels.com/photos/3184419/pexels-photo-3184419.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Strategic planning" class="hero-bg-image">
+                    <div class="hero-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="hero-wrapper">
+                        <div class="hero-content animate-fade-in">
+                            <span class="hero-badge animate-slide-in">Home 2</span>
+                            <h1 class="hero-title animate-slide-in">Strategic <span class="text-gradient">Solutions</span></h1>
+                            <p class="hero-description animate-slide-in">Comprehensive strategies for sustainable business growth and market leadership.</p>
+                            <div class="hero-buttons animate-slide-in">
+                                <a href="#" class="btn btn-primary btn-large" data-page="signup">Get Started</a>
+                                <a href="#solutions2" class="btn btn-outline-light btn-large scroll-link" data-section="solutions2">Explore Solutions</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Solutions Grid -->
+            <section class="solutions-section" id="solutions2">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Solutions" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">Home 2</span>
+                        <h2>Strategic <span class="text-gradient">Solutions</span></h2>
+                        <p>Tailored strategies to drive your business forward</p>
+                    </div>
+                    
+                    <div class="solutions-grid">
+                        <div class="solution-card animate-card" style="animation-delay: 0.1s">
+                            <div class="solution-icon">
+                                <i class="fas fa-bullseye" aria-hidden="true"></i>
+                            </div>
+                            <h3>Business Strategy</h3>
+                            <p>Develop winning strategies for your business growth with our expert consultants.</p>
+                            <div class="solution-metrics">
+                                <span class="metric">85% Success Rate</span>
+                                <span class="metric">200+ Projects</span>
+                            </div>
+                            <ul class="solution-features">
+                                <li><i class="fas fa-check"></i> Market Analysis</li>
+                                <li><i class="fas fa-check"></i> Competitive Strategy</li>
+                                <li><i class="fas fa-check"></i> Growth Planning</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="solution-card animate-card" style="animation-delay: 0.2s">
+                            <div class="solution-icon">
+                                <i class="fas fa-chart-bar" aria-hidden="true"></i>
+                            </div>
+                            <h3>Financial Planning</h3>
+                            <p>Optimize your finances with expert guidance and data-driven approaches.</p>
+                            <div class="solution-metrics">
+                                <span class="metric">32% Avg Growth</span>
+                                <span class="metric">$2.5M Revenue</span>
+                            </div>
+                            <ul class="solution-features">
+                                <li><i class="fas fa-check"></i> Budget Optimization</li>
+                                <li><i class="fas fa-check"></i> Investment Strategy</li>
+                                <li><i class="fas fa-check"></i> Risk Management</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="solution-card animate-card" style="animation-delay: 0.3s">
+                            <div class="solution-icon">
+                                <i class="fas fa-rocket" aria-hidden="true"></i>
+                            </div>
+                            <h3>Growth Advisory</h3>
+                            <p>Scale your business to new heights with our growth advisory services.</p>
+                            <div class="solution-metrics">
+                                <span class="metric">150% Growth</span>
+                                <span class="metric">25+ Markets</span>
+                            </div>
+                            <ul class="solution-features">
+                                <li><i class="fas fa-check"></i> Market Expansion</li>
+                                <li><i class="fas fa-check"></i> Product Development</li>
+                                <li><i class="fas fa-check"></i> Strategic Partnerships</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Section (for Home 2) -->
+            <section class="dashboard-section" id="dashboard2">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Dashboard" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">Analytics Dashboard</span>
+                        <h2>Powerful <span class="text-gradient">Insights</span></h2>
+                        <p>Real-time data visualization and performance metrics</p>
+                    </div>
+                    
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card animate-float-card" style="animation-delay: 0.1s">
+                            <div class="card-icon pulse-animation">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                            </div>
+                            <h3>Market Analysis</h3>
+                            <p>Real-time market insights and trends with predictive analytics.</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                            <div class="card-stats">
+                                <div class="stat">
+                                    <span class="stat-value">+45%</span>
+                                    <span class="stat-label">Growth</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">23%</span>
+                                    <span class="stat-label">Share</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-card animate-float-card" style="animation-delay: 0.2s">
+                            <div class="card-icon pulse-animation">
+                                <i class="fas fa-users" aria-hidden="true"></i>
+                            </div>
+                            <h3>Team Performance</h3>
+                            <p>Track your team's KPIs and optimize productivity.</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 92%"></div>
+                            </div>
+                            <div class="card-stats">
+                                <div class="stat">
+                                    <span class="stat-value">98%</span>
+                                    <span class="stat-label">Efficiency</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">12</span>
+                                    <span class="stat-label">Members</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-card animate-float-card" style="animation-delay: 0.3s">
+                            <div class="card-icon pulse-animation">
+                                <i class="fas fa-clock" aria-hidden="true"></i>
+                            </div>
+                            <h3>Project Timeline</h3>
+                            <p>Monitor project progress with real-time updates.</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 78%"></div>
+                            </div>
+                            <div class="card-stats">
+                                <div class="stat">
+                                    <span class="stat-value">15</span>
+                                    <span class="stat-label">Active</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">92%</span>
+                                    <span class="stat-label">On Time</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="dashboard-card animate-float-card" style="animation-delay: 0.4s">
+                            <div class="card-icon pulse-animation">
+                                <i class="fas fa-chart-pie" aria-hidden="true"></i>
+                            </div>
+                            <h3>Financial Overview</h3>
+                            <p>Revenue and expenses tracker with financial insights.</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 67%"></div>
+                            </div>
+                            <div class="card-stats">
+                                <div class="stat">
+                                    <span class="stat-value">$2.5M</span>
+                                    <span class="stat-label">Revenue</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-value">32%</span>
+                                    <span class="stat-label">Growth</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section (for Home 2) -->
+            <section class="about-section" id="about2">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Business meeting" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="about-wrapper">
+                        <div class="about-content animate-on-scroll">
+                            <span class="section-tag">About Us</span>
+                            <h2>We're <span class="text-gradient">Stackly</span></h2>
+                            <p class="about-text">Stackly Consulting is a premier business consulting firm dedicated to helping organizations achieve their full potential. With years of experience and a team of expert consultants, we provide strategic guidance and innovative solutions to businesses of all sizes.</p>
+                            <p class="about-text">Our approach combines deep industry knowledge with cutting-edge analytics to deliver measurable results. We don't just advise – we partner with you to implement solutions that drive real growth.</p>
+                            <div class="about-features">
+                                <div class="about-feature">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    <span>10+ Years Experience</span>
+                                </div>
+                                <div class="about-feature">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    <span>200+ Happy Clients</span>
+                                </div>
+                                <div class="about-feature">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    <span>50+ Expert Consultants</span>
+                                </div>
+                                <div class="about-feature">
+                                    <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                    <span>15+ Industry Awards</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section (for Home 2) -->
+            <section class="services-section" id="services2">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Business team" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">What We Do</span>
+                        <h2>Our <span class="text-gradient">Services</span></h2>
+                        <p>Comprehensive solutions tailored to your business needs</p>
+                    </div>
+                    
+                    <div class="services-grid">
+                        <div class="service-card animate-card" style="animation-delay: 0.1s">
+                            <div class="service-icon">
+                                <i class="fas fa-handshake" aria-hidden="true"></i>
+                            </div>
+                            <h3>Business Consulting</h3>
+                            <p>Expert advice to improve business performance and operational efficiency across all departments.</p>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.2s">
+                            <div class="service-icon">
+                                <i class="fas fa-calculator" aria-hidden="true"></i>
+                            </div>
+                            <h3>Financial Advisory</h3>
+                            <p>Strategic financial planning and management to optimize resources and maximize returns.</p>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.3s">
+                            <div class="service-icon">
+                                <i class="fas fa-chart-line" aria-hidden="true"></i>
+                            </div>
+                            <h3>Market Research</h3>
+                            <p>In-depth market analysis and insights to identify opportunities and mitigate risks.</p>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.4s">
+                            <div class="service-icon">
+                                <i class="fas fa-users-cog" aria-hidden="true"></i>
+                            </div>
+                            <h3>HR Consulting</h3>
+                            <p>Human resource optimization, talent acquisition, and team building strategies.</p>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.5s">
+                            <div class="service-icon">
+                                <i class="fas fa-microchip" aria-hidden="true"></i>
+                            </div>
+                            <h3>Digital Transformation</h3>
+                            <p>Leverage technology to streamline operations and enhance customer experiences.</p>
+                        </div>
+                        
+                        <div class="service-card animate-card" style="animation-delay: 0.6s">
+                            <div class="service-icon">
+                                <i class="fas fa-globe-asia" aria-hidden="true"></i>
+                            </div>
+                            <h3>International Business</h3>
+                            <p>Global market entry strategies and cross-border business development.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section (for Home 2) -->
+            <section class="projects-section" id="projects2">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Project meeting" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">Our Work</span>
+                        <h2>Featured <span class="text-gradient">Projects</span></h2>
+                        <p>Successful transformations we've delivered for our clients</p>
+                    </div>
+                    
+                    <div class="projects-grid">
+                        <div class="project-card animate-card" style="animation-delay: 0.1s">
+                            <img src="https://images.pexels.com/photos/3760069/pexels-photo-3760069.jpeg?auto=compress&cs=tinysrgb&w=600&fm=webp" alt="Tech Startup Project">
+                            <div class="project-content">
+                                <h3>Tech Startup Scale-up</h3>
+                                <p>300% revenue growth in 2 years</p>
+                                <span class="project-tag">Growth</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-card animate-card" style="animation-delay: 0.2s">
+                            <img src="https://images.pexels.com/photos/4386326/pexels-photo-4386326.jpeg?auto=compress&cs=tinysrgb&w=600&fm=webp" alt="Manufacturing Project">
+                            <div class="project-content">
+                                <h3>Manufacturing Optimization</h3>
+                                <p>45% cost reduction</p>
+                                <span class="project-tag">Efficiency</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-card animate-card" style="animation-delay: 0.3s">
+                            <img src="https://images.pexels.com/photos/3861972/pexels-photo-3861972.jpeg?auto=compress&cs=tinysrgb&w=600&fm=webp" alt="Retail Expansion Project">
+                            <div class="project-content">
+                                <h3>Retail Chain Expansion</h3>
+                                <p>12 new locations across India</p>
+                                <span class="project-tag">Expansion</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section (for Home 2) -->
+            <section class="contact-section" id="contact2">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Contact us" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">Get In Touch</span>
+                        <h2>Contact <span class="text-gradient">Us</span></h2>
+                        <p>We'd love to hear from you</p>
+                    </div>
+                    
+                    <div class="contact-wrapper">
+                        <div class="contact-info animate-on-scroll">
+                            <div class="contact-card">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Visit Us</h4>
+                                    <p>Chinna Thirupathi, Salem<br>Tamil Nadu, India - 636001</p>
+                                </div>
+                            </div>
+                            <div class="contact-card">
+                                <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Call Us</h4>
+                                    <p>+91 12345 67890<br>+91 98765 43210</p>
+                                </div>
+                            </div>
+                            <div class="contact-card">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Email Us</h4>
+                                    <p>info@stackly.com<br>support@stackly.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-card">
+                                <i class="fas fa-clock" aria-hidden="true"></i>
+                                <div>
+                                    <h4>Working Hours</h4>
+                                    <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 2:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form animate-on-scroll">
+                            <h3>Send a Message</h3>
+                            <form id="contactForm2" novalidate>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="contactName2" class="visually-hidden">Full Name</label>
+                                        <input type="text" id="contactName2" name="name" placeholder="Your full name" required>
+                                        <span class="error-message" id="contactNameError2"></span>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="contactEmail2" class="visually-hidden">Email Address</label>
+                                        <input type="email" id="contactEmail2" name="email" placeholder="Your email address" required>
+                                        <span class="error-message" id="contactEmailError2"></span>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactSubject2" class="visually-hidden">Subject</label>
+                                    <input type="text" id="contactSubject2" name="subject" placeholder="Subject" required>
+                                    <span class="error-message" id="contactSubjectError2"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactMessage2" class="visually-hidden">Message</label>
+                                    <textarea id="contactMessage2" name="message" rows="5" placeholder="Your message" required></textarea>
+                                    <span class="error-message" id="contactMessageError2"></span>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                                <div class="form-success" id="contactSuccess2">Message sent successfully! We'll get back to you soon.</div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section (for Home 2) -->
+            <section class="testimonials-section">
+                <div class="section-background">
+                    <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Testimonials" class="section-bg-image">
+                    <div class="section-overlay"></div>
+                </div>
+                <div class="container">
+                    <div class="section-header animate-on-scroll">
+                        <span class="section-tag">Testimonials</span>
+                        <h2>What Our <span class="text-gradient">Clients Say</span></h2>
+                    </div>
+                    
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card animate-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"Stackly transformed our business operations completely. Their strategic insights helped us achieve 300% growth in just 2 years."</p>
+                            <div class="client-info">
+                                <h4>Rajesh Kumar</h4>
+                                <p>CEO, Techstart</p>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-card animate-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"The financial advisory services from Stackly helped us optimize our resources and increase profitability by 45%."</p>
+                            <div class="client-info">
+                                <h4>Priya Sharma</h4>
+                                <p>CFO, Manufacturepro</p>
+                            </div>
+                        </div>
+                        
+                        <div class="testimonial-card animate-card">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"Their market research was instrumental in our successful expansion into new markets. Highly recommended!"</p>
+                            <div class="client-info">
+                                <h4>Amit Patel</h4>
+                                <p>Director, Retailchain</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Partners Section (for Home 2) -->
+            <section class="partners-section">
+                <div class="container">
+                    <h3 class="trusted-link">Trusted by Industry Leaders</h3>
+                    <div class="partners-grid">
+                        <div class="partner-item trusted-link">Techstart</div>
+                        <div class="partner-item trusted-link">Manufacturepro</div>
+                        <div class="partner-item trusted-link">Retailchain</div>
+                        <div class="partner-item trusted-link">Healthcare+</div>
+                        <div class="partner-item trusted-link">Financecorp</div>
+                        <div class="partner-item trusted-link">Globaltrade</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- LOGIN PAGE -->
+        <div id="login-page" class="page">
+            <div class="auth-container">
+                <div class="auth-background">
+                    <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Login background" class="auth-bg-image">
+                    <div class="auth-overlay"></div>
+                </div>
+                <div class="auth-box animate-pop-in">
+                    <div class="auth-logo">STACKLY</div>
+                    <h2>Welcome Back</h2>
+                    <p class="auth-subtitle">Log in to your account</p>
+                    <form id="loginForm" novalidate>
+                        <div class="form-group">
+                            <label for="loginEmail">Email Address</label>
+                            <input type="email" id="loginEmail" name="email" placeholder="Enter your email" required>
+                            <span class="error-message" id="loginEmailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required minlength="6">
+                            <span class="error-message" id="loginPasswordError"></span>
+                        </div>
+                        <div class="form-options">
+                            <label class="checkbox">
+                                <input type="checkbox" name="remember"> Remember me
+                            </label>
+                            <a href="#" class="forgot-link" id="forgotPasswordLink">Forgot your password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Log In</button>
+                        <div class="form-success" id="loginSuccess"></div>
+                    </form>
+                    <p class="auth-link">Don't have an account? <a href="#" data-page="signup">Sign Up</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SIGNUP PAGE - Terms link color changed -->
+        <div id="signup-page" class="page">
+            <div class="auth-container">
+                <div class="auth-background">
+                    <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Signup background" class="auth-bg-image">
+                    <div class="auth-overlay"></div>
+                </div>
+                <div class="auth-box animate-pop-in">
+                    <div class="auth-logo">STACKLY</div>
+                    <h2>Create Account</h2>
+                    <p class="auth-subtitle">Join Stackly today</p>
+                    <form id="signupForm" novalidate>
+                        <div class="form-group">
+                            <label for="signupName">Full Name</label>
+                            <input type="text" id="signupName" name="fullname" placeholder="Enter your full name" required>
+                            <span class="error-message" id="signupNameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="signupEmail">Email Address</label>
+                            <input type="email" id="signupEmail" name="email" placeholder="Enter your email" required>
+                            <span class="error-message" id="signupEmailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="signupPassword">Password</label>
+                            <input type="password" id="signupPassword" name="password" placeholder="Create a password (min. 6 characters)" required minlength="6">
+                            <span class="error-message" id="signupPasswordError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" name="confirm_password" placeholder="Confirm your password" required>
+                            <span class="error-message" id="confirmPasswordError"></span>
+                        </div>
+                        <div class="form-options">
+                            <label class="checkbox">
+                                <input type="checkbox" id="termsCheckbox" name="terms" required> I agree to the <a href="#" id="termsLink" class="terms-link-colored">Terms & Conditions</a>
+                            </label>
+                            <span class="error-message" id="termsError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+                        <div class="form-success" id="signupSuccess"></div>
+                    </form>
+                    <p class="auth-link">Already have an account? <a href="#" data-page="login">Log In</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 404 PAGE -->
+        <div id="error-page" class="page">
+            <div class="error-container">
+                <div class="error-background">
+                    <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1920&fm=webp" alt="Error background" class="error-bg-image">
+                    <div class="error-overlay"></div>
+                </div>
+                <div class="error-content animate-float">
+                    <div class="error-404">
+                        <span>4</span>
+                        <span>0</span>
+                        <span>4</span>
+                    </div>
+                    <h2>Page Not Found</h2>
+                    <p>The page you're looking for doesn't exist or has been moved.</p>
+                    <div class="error-actions">
+                        <a href="#" class="btn btn-primary" data-page="home">
+                            <i class="fas fa-home" aria-hidden="true"></i> Back to Home
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER - Home 2 button removed -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">STACKLY</div>
+                    <p class="footer-address">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Chinna Thirupathi, Salem - 636001
+                    </p>
+                    <p class="footer-phone">
+                        <i class="fas fa-phone-alt" aria-hidden="true"></i> +91 12345 67890
+                    </p>
+                    <p class="footer-email">
+                        <i class="fas fa-envelope" aria-hidden="true"></i> info@stackly.com
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="#about" class="scroll-link" data-section="about">About</a></li>
+                        <li><a href="#services" class="scroll-link" data-section="services">Services</a></li>
+                        <li><a href="#projects" class="scroll-link" data-section="projects">Projects</a></li>
+                        <li><a href="#contact" class="scroll-link" data-section="contact">Contact</a></li>
+                        <li><a href="#dashboard" class="scroll-link" data-section="dashboard">Dashboard</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#" id="termsLinkFooter" class="footer-link-404">Terms & Conditions</a></li>
+                        <li><a href="#" id="privacyLinkFooter" class="footer-link-404">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates and insights</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <label for="newsletterEmail" class="visually-hidden">Email Address</label>
+                        <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary" aria-label="Subscribe">Subscribe</button>
+                    </form>
+                    <span class="error-message" id="newsletterError"></span>
+                    <div class="form-success" id="newsletterSuccess">Thanks for subscribing!</div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Stackly Consulting. All rights reserved. | Designed with <i class="fas fa-heart" aria-hidden="true"></i> in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
